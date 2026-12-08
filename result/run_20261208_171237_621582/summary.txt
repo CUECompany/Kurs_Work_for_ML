@@ -1,0 +1,5 @@
+Лучшая комбинация: Genetic + Ridge (alpha=10)
+MAE: 330.963701
+RMSE: 597.270649
+R2: 0.963357
+Графики и модели сохранены в: C:\Users\Дудос\Desktop\Kurs_Work_ML_Desktop\result\run_20261208_171237_621582

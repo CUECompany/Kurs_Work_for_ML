@@ -1,0 +1,7 @@
+PySide6>=6.6
+numpy
+pandas
+scikit-learn
+matplotlib
+scipy
+joblibpyTelegramBotAPI>=4.15

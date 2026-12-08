@@ -1,0 +1,45 @@
+Genetic — 36 признаков
+- numeric__income
+- numeric__dependents
+- numeric__visits_last_year
+- numeric__systolic_bp
+- numeric__diastolic_bp
+- numeric__ldl
+- numeric__policy_changes_last_2yrs
+- numeric__provider_quality
+- numeric__monthly_premium
+- numeric__hypertension
+- numeric__diabetes
+- numeric__asthma
+- numeric__copd
+- numeric__cardiovascular_disease
+- numeric__kidney_disease
+- numeric__liver_disease
+- numeric__arthritis
+- numeric__mental_health
+- numeric__proc_surgery_count
+- numeric__proc_physio_count
+- categorical__sex_Female
+- categorical__sex_Other
+- categorical__region_Central
+- categorical__region_North
+- categorical__region_South
+- categorical__education_Bachelors
+- categorical__education_Doctorate
+- categorical__education_HS
+- categorical__education_Masters
+- categorical__marital_status_Widowed
+- categorical__smoker_Former
+- categorical__plan_type_EPO
+- categorical__plan_type_HMO
+- categorical__network_tier_Bronze
+- categorical__network_tier_Platinum
+- categorical__network_tier_Silver
+
+Ridge L2 — 6 признаков
+- numeric__annual_premium
+- numeric__monthly_premium
+- categorical__network_tier_Bronze
+- categorical__network_tier_Gold
+- categorical__network_tier_Platinum
+- categorical__network_tier_Silver

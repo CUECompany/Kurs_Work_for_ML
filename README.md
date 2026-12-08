@@ -1,4 +1,4 @@
-# ML Medical Cost — Desktop + Telegram
+# ML Medical Cost
 
 Проект содержит два интерфейса для одного конвейера машинного обучения:
 - Desktop-приложение на PySide6;

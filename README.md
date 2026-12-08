@@ -52,31 +52,6 @@ pip install -r requirements.txt
 python desktop_app.py
 ```
 
-## Запуск Telegram-бота
-
-1. Создай бота через `@BotFather` и скопируй токен.
-2. Перед запуском задай токен в переменной окружения. Не записывай его непосредственно в исходный код.
-
-Windows PowerShell:
-```powershell
-$env:TELEGRAM_BOT_TOKEN="ТОКЕН_ОТ_BOTFATHER"
-python telegram_bot.py
-```
-
-Windows CMD:
-```cmd
-set TELEGRAM_BOT_TOKEN=ТОКЕН_ОТ_BOTFATHER
-python telegram_bot.py
-```
-
-Linux/macOS:
-```bash
-export TELEGRAM_BOT_TOKEN="ТОКЕН_ОТ_BOTFATHER"
-python telegram_bot.py
-```
-
-После `/start` бот всегда использует встроенный `medical_insurance_700k (1).csv`. Отправка CSV-документов не поддерживается.
-
 ## Важные замечания
 
 - Для корректной работы CSV должен содержать целевой столбец `annual_medical_cost`.
